@@ -81,6 +81,7 @@
                     <a href="#beranda" class="text-gray-600 hover:text-primary-600 font-medium transition py-2 text-sm" data-i18n="nav_beranda">Beranda</a>
                     <a href="#program" class="text-gray-600 hover:text-primary-600 font-medium transition py-2 text-sm" data-i18n="nav_program">Program</a>
                     <a href="#wilayah" class="text-gray-600 hover:text-primary-600 font-medium transition py-2 text-sm" data-i18n="nav_wilayah">Fokus Wilayah</a>
+                    <a href="#modul" class="text-gray-600 hover:text-primary-600 font-medium transition py-2 text-sm" data-i18n="nav_modul">Modul</a>
                     <a href="#galeri" class="text-gray-600 hover:text-primary-600 font-medium transition py-2 text-sm" data-i18n="nav_galeri">Galeri</a>
                     <a href="#mitra" class="text-gray-600 hover:text-primary-600 font-medium transition py-2 text-sm" data-i18n="nav_mitra">Mitra</a>
                     <a href="#kontak" class="text-gray-600 hover:text-primary-600 font-medium transition py-2 text-sm" data-i18n="nav_kontak">Kontak</a>
@@ -117,6 +118,7 @@
                 <a href="#beranda" class="mobile-link block px-3.5 py-2.5 text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-primary-50 rounded-xl transition" data-i18n="nav_beranda">Beranda</a>
                 <a href="#program" class="mobile-link block px-3.5 py-2.5 text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-primary-50 rounded-xl transition" data-i18n="nav_program">Program</a>
                 <a href="#wilayah" class="mobile-link block px-3.5 py-2.5 text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-primary-50 rounded-xl transition" data-i18n="nav_wilayah">Fokus Wilayah</a>
+                <a href="#modul" class="mobile-link block px-3.5 py-2.5 text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-primary-50 rounded-xl transition" data-i18n="nav_modul">Modul</a>
                 <a href="#galeri" class="mobile-link block px-3.5 py-2.5 text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-primary-50 rounded-xl transition" data-i18n="nav_galeri">Galeri</a>
                 <a href="#mitra" class="mobile-link block px-3.5 py-2.5 text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-primary-50 rounded-xl transition" data-i18n="nav_mitra">Mitra</a>
                 <a href="#kontak" class="mobile-link block px-3.5 py-2.5 text-base font-medium text-gray-700 hover:text-primary-600 hover:bg-primary-50 rounded-xl transition" data-i18n="nav_kontak">Kontak</a>
@@ -442,6 +444,415 @@
             </div>
         </div>
 
+        <!-- Publikasi & Modul Section -->
+        <section id="modul" class="scroll-mt-24 py-24 bg-offwhite relative overflow-hidden">
+            <!-- Soft Ambient Blobs -->
+            <div class="absolute -top-24 -left-24 w-80 h-80 bg-amber-200/25 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute -bottom-24 -right-24 w-96 h-96 bg-pink-200/25 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                <!-- Section Header -->
+                <div class="text-center mb-14 reveal">
+                    <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary-50 border border-primary-200/80 text-primary-800 text-xs font-bold uppercase tracking-wider mb-3.5 shadow-xs">
+                        <i class="fas fa-book-open text-primary-600"></i>
+                        <span data-i18n="modul_badge">Publikasi &amp; Modul Gratis</span>
+                    </span>
+                    <h2 class="text-3xl md:text-5xl font-serif font-bold text-primary-950 mb-4" data-i18n="modul_section_title">Modul Pendampingan Keluarga</h2>
+                    <div class="w-20 h-1 bg-gradient-to-r from-primary-800 to-accent-500 mx-auto rounded-full mb-5"></div>
+                    <p class="text-gray-600 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed" data-i18n="modul_section_desc">
+                        Panduan praktis berbasis kunjungan rumah untuk mendampingi keluarga dengan anak autisme atau indikasi autisme secara hangat, inklusif, dan mudah dipraktikkan.
+                    </p>
+                </div>
+
+                <!-- Featured Book Showcase Card -->
+                <div class="bg-white rounded-3xl shadow-xl shadow-primary-900/5 border border-gray-100 overflow-hidden reveal delay-100">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 items-stretch">
+                        <!-- Left Column: Book Cover Stage -->
+                        <div class="lg:col-span-5 bg-gradient-to-br from-amber-50 via-pink-50/40 to-primary-50/70 p-8 sm:p-10 lg:p-12 flex flex-col items-center justify-center relative border-b lg:border-b-0 lg:border-r border-gray-100">
+                            <div class="absolute inset-0 opacity-[0.04] pointer-events-none bg-[radial-gradient(#4b0138_1px,transparent_1px)] [background-size:20px_20px]"></div>
+
+                            <div class="modul-book-wrap relative z-10 w-full max-w-[260px] sm:max-w-[290px]">
+                                <button type="button" id="cover-modul-trigger" class="modul-book-card group block w-full text-left overflow-hidden bg-amber-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-600 focus-visible:ring-offset-4 cursor-pointer" aria-label="Intip isi Modul Pendampingan Keluarga">
+                                    <img src="Modul/previews/modul_cover.webp" width="932" height="1311" alt="Sampul Modul Pendampingan Keluarga — Umma Muda Indonesia" class="w-full h-auto block">
+                                    <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-primary-950/85 via-primary-950/40 to-transparent p-4 flex items-center justify-center opacity-0 group-hover:opacity-100 group-focus-visible:opacity-100 transition duration-300">
+                                        <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white text-primary-900 text-xs font-bold shadow-md">
+                                            <i class="fas fa-eye text-primary-600"></i>
+                                            <span data-i18n="modul_cover_hint">Klik untuk Intip Isi</span>
+                                        </span>
+                                    </span>
+                                </button>
+                            </div>
+
+                            <!-- Metadata Pills under Cover -->
+                            <div class="relative z-10 mt-7 flex flex-wrap justify-center gap-2">
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-emerald-50 border border-emerald-200 text-emerald-800 text-xs font-semibold">
+                                    <i class="fas fa-check-circle text-[11px]"></i>
+                                    <span data-i18n="modul_meta_free">Gratis</span>
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/90 border border-gray-200 text-gray-700 text-xs font-medium shadow-2xs">
+                                    <i class="fas fa-file-pdf text-rose-500 text-[11px]"></i>
+                                    <span data-i18n="modul_meta_pages">40 Halaman • A5</span>
+                                </span>
+                                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/90 border border-gray-200 text-gray-700 text-xs font-medium shadow-2xs">
+                                    <i class="fas fa-calendar-alt text-primary-600 text-[11px]"></i>
+                                    <span data-i18n="modul_meta_year">Edisi 2026</span>
+                                </span>
+                            </div>
+                        </div>
+
+                        <!-- Right Column: Content, 4 Visits & Actions -->
+                        <div class="lg:col-span-7 p-7 sm:p-10 lg:p-12 flex flex-col justify-center">
+                            <h3 class="text-2xl sm:text-3xl font-serif font-bold text-primary-950 mb-2 leading-tight" data-i18n="modul_book_title">
+                                Modul Pendampingan Keluarga
+                            </h3>
+                            <p class="text-sm sm:text-base font-medium text-primary-700 mb-4" data-i18n="modul_book_subtitle">
+                                Buku panduan 4 kunjungan rumah untuk keluarga dengan anak autisme atau indikasi autisme
+                            </p>
+                            <p class="text-gray-600 text-sm sm:text-base leading-relaxed mb-6" data-i18n="modul_book_desc">
+                                Disusun oleh Umma Muda Indonesia untuk keluarga Orang Asli Papua di Kota &amp; Kabupaten Sorong. Membantu pendamping dan orang tua menjalankan 4 sesi terarah (60 menit/kunjungan) tanpa menghakimi, lengkap dengan latihan rumah yang praktis.
+                            </p>
+
+                            <!-- 4 Color-Coded Visits Mini Grid -->
+                            <div class="mb-5">
+                                <p class="text-xs font-bold uppercase tracking-wider text-gray-500 mb-3" data-i18n="modul_visits_heading">Isi Utama  4 Kunjungan Terarah</p>
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                                    <button type="button" data-open-modul-tab="halaman" data-preview-index="1" class="group text-left p-3.5 rounded-2xl bg-teal-50/70 hover:bg-teal-50 border border-teal-200/70 hover:border-teal-400 transition flex items-start gap-3 cursor-pointer">
+                                        <span class="w-7 h-7 rounded-lg bg-teal-700 text-white text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">1</span>
+                                        <span class="min-w-0">
+                                            <span class="block text-xs font-bold text-teal-900 group-hover:text-teal-700 transition" data-i18n="modul_v1_title">Mengenal anak saya</span>
+                                            <span class="block text-xs text-teal-800/80 mt-0.5 leading-snug" data-i18n="modul_v1_short">Meluruskan mitos, tanda awal &amp; profil anak</span>
+                                        </span>
+                                    </button>
+                                    <button type="button" data-open-modul-tab="halaman" data-preview-index="2" class="group text-left p-3.5 rounded-2xl bg-orange-50/70 hover:bg-orange-50 border border-orange-200/70 hover:border-orange-400 transition flex items-start gap-3 cursor-pointer">
+                                        <span class="w-7 h-7 rounded-lg bg-orange-600 text-white text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">2</span>
+                                        <span class="min-w-0">
+                                            <span class="block text-xs font-bold text-orange-900 group-hover:text-orange-700 transition" data-i18n="modul_v2_title">Bicara &amp; bermain bersama</span>
+                                            <span class="block text-xs text-orange-800/80 mt-0.5 leading-snug" data-i18n="modul_v2_short">5 cara komunikasi &amp; panduan bermain 5 menit</span>
+                                        </span>
+                                    </button>
+                                    <button type="button" data-open-modul-tab="halaman" data-preview-index="3" class="group text-left p-3.5 rounded-2xl bg-blue-50/70 hover:bg-blue-50 border border-blue-200/70 hover:border-blue-400 transition flex items-start gap-3 cursor-pointer">
+                                        <span class="w-7 h-7 rounded-lg bg-blue-700 text-white text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">3</span>
+                                        <span class="min-w-0">
+                                            <span class="block text-xs font-bold text-blue-900 group-hover:text-blue-700 transition" data-i18n="modul_v3_title">Kegiatan harian &amp; saat kewalahan</span>
+                                            <span class="block text-xs text-blue-800/80 mt-0.5 leading-snug" data-i18n="modul_v3_short">Jadwal visual, langkah aman &amp; Rencana tenang</span>
+                                        </span>
+                                    </button>
+                                    <button type="button" data-open-modul-tab="halaman" data-preview-index="4" class="group text-left p-3.5 rounded-2xl bg-pink-50/70 hover:bg-pink-50 border border-pink-200/70 hover:border-primary-500 transition flex items-start gap-3 cursor-pointer">
+                                        <span class="w-7 h-7 rounded-lg bg-primary-600 text-white text-xs font-bold flex items-center justify-center flex-shrink-0 mt-0.5">4</span>
+                                        <span class="min-w-0">
+                                            <span class="block text-xs font-bold text-primary-900 group-hover:text-primary-700 transition" data-i18n="modul_v4_title">Keluarga tidak sendiri</span>
+                                            <span class="block text-xs text-primary-800/80 mt-0.5 leading-snug" data-i18n="modul_v4_short">Kesehatan pengasuh, Lingkaran bantuan &amp; Rencana 3 bulan</span>
+                                        </span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Bonus Printable Flashcards Highlight -->
+                            <div class="mb-7 p-3.5 rounded-2xl bg-amber-50/80 border border-amber-200/80 flex items-start sm:items-center gap-3">
+                                <div class="w-9 h-9 rounded-xl bg-amber-400/30 text-amber-800 flex items-center justify-center flex-shrink-0">
+                                    <i class="fas fa-scissors text-sm"></i>
+                                </div>
+                                <p class="text-xs sm:text-sm text-amber-950 leading-snug" data-i18n="modul_bonus_text">
+                                    <strong>Termasuk Bonus Siap Cetak:</strong> Lembar kerja pendamping, panduan nomor darurat (119 / SAPA 129), serta <strong>12 kartu gambar komunikasi</strong> siap fotokopi &amp; gunting.
+                                </p>
+                            </div>
+
+                            <!-- Action Buttons -->
+                            <div class="flex flex-col sm:flex-row gap-3.5">
+                                <a href="Modul/BUKU%20PENDAMPINGAN%20KELUARGA%20A5.pdf" download="Modul-Pendampingan-Keluarga-Umma-Muda-Indonesia.pdf" class="bg-gradient-to-r from-primary-600 to-pink-600 hover:from-primary-700 hover:to-pink-700 text-white font-semibold px-6 py-3.5 rounded-full shadow-lg shadow-pink-600/25 hover:shadow-xl hover:shadow-pink-600/35 transform hover:-translate-y-0.5 transition duration-300 inline-flex items-center justify-center gap-2.5 text-sm sm:text-base">
+                                    <i class="fas fa-download"></i>
+                                    <span data-i18n="modul_btn_download">Unduh Modul PDF</span>
+                                    <span class="text-[11px] font-medium px-2 py-0.5 rounded-full bg-white/20" data-i18n="modul_file_size">21,9 MB • ID</span>
+                                </a>
+                                <button type="button" id="open-modul-modal" class="bg-white hover:bg-primary-50 text-primary-800 border-2 border-primary-200 hover:border-primary-500 font-semibold px-6 py-3.5 rounded-full transition duration-300 inline-flex items-center justify-center gap-2 text-sm sm:text-base cursor-pointer">
+                                    <i class="fas fa-book-reader text-primary-600"></i>
+                                    <span data-i18n="modul_btn_preview">Intip Isi Modul</span>
+                                </button>
+                            </div>
+
+                            <!-- Supporter Credit Row -->
+                            <div class="mt-6 pt-5 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3 text-xs text-gray-500">
+                                <div class="flex items-center gap-2.5">
+                                    <img src="logo_nathansfoundation.png" alt="Nathan's Foundation" class="h-6 w-auto object-contain opacity-85">
+                                    <span data-i18n="modul_supported_by">Didukung oleh <strong class="text-gray-700">Nathan's Foundation</strong></span>
+                                </div>
+                                <span class="text-gray-400" data-i18n="modul_lang_note">Dokumen PDF berbahasa Indonesia</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Native Interactive Preview Modal (<dialog>) -->
+        <dialog id="modul-preview-modal" closedby="any" aria-labelledby="modul-modal-title" class="modul-dialog">
+            <!-- Modal Header -->
+            <div class="flex items-start justify-between gap-4 px-5 sm:px-7 py-4 sm:py-5 border-b border-gray-100 bg-gradient-to-r from-primary-50/70 via-white to-amber-50/50 flex-shrink-0">
+                <div class="min-w-0">
+                    <span class="text-[11px] font-bold uppercase tracking-wider text-primary-600 block mb-0.5" data-i18n="modul_modal_kicker">Pratinjau Modul</span>
+                    <h1 id="modul-modal-title" class="font-serif text-lg sm:text-2xl font-bold text-primary-950 leading-snug" data-i18n="modul_modal_title">
+                        Modul Pendampingan Keluarga
+                    </h1>
+                    <p class="text-xs text-gray-500 mt-0.5" data-i18n="modul_modal_meta">40 Halaman • Format A5 • Papua Autism Outreach (2026)</p>
+                </div>
+                <form method="dialog">
+                    <button type="submit" autofocus aria-label="Tutup Pratinjau" class="w-9 h-9 rounded-full bg-white border border-gray-200 text-gray-500 hover:text-primary-700 hover:border-primary-300 hover:bg-primary-50 transition flex items-center justify-center flex-shrink-0 cursor-pointer focus:outline-none focus-visible:ring-2 focus-visible:ring-primary-600">
+                        <i class="fas fa-times text-base"></i>
+                    </button>
+                </form>
+            </div>
+
+            <!-- Accessible Tablist -->
+            <div class="px-5 sm:px-7 border-b border-gray-100 bg-white flex-shrink-0">
+                <div class="modul-tablist" role="tablist" focusgroup="tablist nomemory" aria-label="Bagian pratinjau modul">
+                    <button type="button" role="tab" id="tab-ringkasan" class="modul-tab px-4 py-3.5 text-sm font-semibold inline-flex items-center gap-2 cursor-pointer" aria-selected="true" focusgroupstart data-tab-target="panel-ringkasan">
+                        <i class="fas fa-list-check text-xs"></i>
+                        <span data-i18n="modul_tab_summary">Ringkasan 4 Kunjungan</span>
+                    </button>
+                    <button type="button" role="tab" id="tab-halaman" class="modul-tab px-4 py-3.5 text-sm font-semibold inline-flex items-center gap-2 cursor-pointer" aria-selected="false" data-tab-target="panel-halaman">
+                        <i class="fas fa-images text-xs"></i>
+                        <span data-i18n="modul_tab_pages">Intip Halaman (6)</span>
+                    </button>
+                    <button type="button" role="tab" id="tab-info" class="modul-tab px-4 py-3.5 text-sm font-semibold inline-flex items-center gap-2 cursor-pointer" aria-selected="false" data-tab-target="panel-info">
+                        <i class="fas fa-circle-info text-xs"></i>
+                        <span data-i18n="modul_tab_info">Info &amp; Tim Penyusun</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Scrollable Modal Body -->
+            <div class="modul-dialog-body flex-1 overflow-y-auto bg-gray-50/60">
+                <!-- Panel 1: Ringkasan 4 Kunjungan (Native <details> Accordion) -->
+                <div id="panel-ringkasan" role="tabpanel" aria-labelledby="tab-ringkasan" tabindex="0">
+                    <div class="p-5 sm:p-7 space-y-3 modul-accordion">
+                        <p class="text-xs sm:text-sm text-gray-600 mb-4 leading-relaxed" data-i18n="modul_acc_intro">
+                            Modul dirancang untuk 4 kali kunjungan rumah berdurasi <strong>60 menit</strong> per kunjungan (Menyapa 10 mnt • Belajar 15 mnt • Mencoba bersama 20 mnt • Latihan rumah 10 mnt • Penutup 5 mnt).
+                        </p>
+
+                        <!-- Pembuka -->
+                        <details>
+                            <summary class="px-4 py-3.5 hover:bg-gray-50 transition">
+                                <span class="px-2.5 py-0.5 rounded-full bg-gray-100 text-gray-700 text-[11px] font-bold flex-shrink-0" data-i18n="modul_acc0_badge">Hal. 2–6</span>
+                                <span class="text-sm font-semibold text-primary-950" data-i18n="modul_acc0_title">Pembuka, Tujuan &amp; Pegangan Pendamping</span>
+                            </summary>
+                            <div class="px-4 pb-4 pt-1 pl-11 text-sm text-gray-600 space-y-1.5 border-t border-gray-100">
+                                <p data-i18n="modul_acc0_desc">Memuat panduan penggunaan buku untuk keluarga dan kader, alur kunjungan 60 menit, serta etika pendampingan (datang sebagai teman belajar, menjaga kerahasiaan, tanpa menyalahkan orang tua).</p>
+                            </div>
+                        </details>
+
+                        <!-- Kunjungan 1 -->
+                        <details open>
+                            <summary class="px-4 py-3.5 hover:bg-teal-50/40 transition">
+                                <span class="px-2.5 py-0.5 rounded-full bg-teal-700 text-white text-[11px] font-bold flex-shrink-0" data-i18n="modul_acc1_badge">Kunjungan 1 • Hal. 7–14</span>
+                                <span class="text-sm font-semibold text-primary-950" data-i18n="modul_acc1_title">Mengenal anak saya</span>
+                            </summary>
+                            <div class="px-4 pb-4 pt-2 pl-11 text-sm text-gray-600 space-y-2 border-t border-gray-100">
+                                <p data-i18n="modul_acc1_desc">Membantu keluarga memahami autisme secara hangat: meluruskan stigma &amp; mitos ("Kata orang, dan yang benar"), mengenali tanda yang perlu diperiksa (acuan CDC), menyusun profil kekuatan anak, dan latihan rumah 1.</p>
+                                <button type="button" data-jump-preview="1" class="text-xs font-semibold text-teal-700 hover:text-teal-900 inline-flex items-center gap-1.5 cursor-pointer">
+                                    <i class="fas fa-eye"></i>
+                                    <span data-i18n="modul_view_page_sample">Lihat contoh halaman ini</span>
+                                </button>
+                            </div>
+                        </details>
+
+                        <!-- Kunjungan 2 -->
+                        <details>
+                            <summary class="px-4 py-3.5 hover:bg-orange-50/40 transition">
+                                <span class="px-2.5 py-0.5 rounded-full bg-orange-600 text-white text-[11px] font-bold flex-shrink-0" data-i18n="modul_acc2_badge">Kunjungan 2 • Hal. 15–20</span>
+                                <span class="text-sm font-semibold text-primary-950" data-i18n="modul_acc2_title">Bicara dan bermain bersama</span>
+                            </summary>
+                            <div class="px-4 pb-4 pt-2 pl-11 text-sm text-gray-600 space-y-2 border-t border-gray-100">
+                                <p data-i18n="modul_acc2_desc">Memahami bahwa anak yang belum bicara tetap berkomunikasi. Berisi 5 cara komunikasi efektif di rumah, panduan bermain bersama 5 menit setiap hari, memberi dua pilihan, serta ceklis latihan rumah 2.</p>
+                                <button type="button" data-jump-preview="2" class="text-xs font-semibold text-orange-700 hover:text-orange-900 inline-flex items-center gap-1.5 cursor-pointer">
+                                    <i class="fas fa-eye"></i>
+                                    <span data-i18n="modul_view_page_sample">Lihat contoh halaman ini</span>
+                                </button>
+                            </div>
+                        </details>
+
+                        <!-- Kunjungan 3 -->
+                        <details>
+                            <summary class="px-4 py-3.5 hover:bg-blue-50/40 transition">
+                                <span class="px-2.5 py-0.5 rounded-full bg-blue-700 text-white text-[11px] font-bold flex-shrink-0" data-i18n="modul_acc3_badge">Kunjungan 3 • Hal. 21–26</span>
+                                <span class="text-sm font-semibold text-primary-950" data-i18n="modul_acc3_title">Kegiatan harian dan saat anak kewalahan</span>
+                            </summary>
+                            <div class="px-4 pb-4 pt-2 pl-11 text-sm text-gray-600 space-y-2 border-t border-gray-100">
+                                <p data-i18n="modul_acc3_desc">Membangun rutinitas visual sederhana (mis. urutan mandi), mengenali pemicu anak kewalahan, langkah aman menenangkan anak (termasuk pesan tegas anti-pasung/ikat), dan lembar "Rencana tenang".</p>
+                                <button type="button" data-jump-preview="3" class="text-xs font-semibold text-blue-700 hover:text-blue-900 inline-flex items-center gap-1.5 cursor-pointer">
+                                    <i class="fas fa-eye"></i>
+                                    <span data-i18n="modul_view_page_sample">Lihat contoh halaman ini</span>
+                                </button>
+                            </div>
+                        </details>
+
+                        <!-- Kunjungan 4 -->
+                        <details>
+                            <summary class="px-4 py-3.5 hover:bg-pink-50/40 transition">
+                                <span class="px-2.5 py-0.5 rounded-full bg-primary-600 text-white text-[11px] font-bold flex-shrink-0" data-i18n="modul_acc4_badge">Kunjungan 4 • Hal. 27–31</span>
+                                <span class="text-sm font-semibold text-primary-950" data-i18n="modul_acc4_title">Keluarga tidak sendiri</span>
+                            </summary>
+                            <div class="px-4 pb-4 pt-2 pl-11 text-sm text-gray-600 space-y-2 border-t border-gray-100">
+                                <p data-i18n="modul_acc4_desc">Menjaga kesehatan fisik dan mental pengasuh, latihan menjawab komentar lingkungan dengan tenang, memetakan "Lingkaran bantuan", dan menyusun "Rencana 3 bulan" bersama keluarga.</p>
+                                <button type="button" data-jump-preview="4" class="text-xs font-semibold text-primary-700 hover:text-primary-900 inline-flex items-center gap-1.5 cursor-pointer">
+                                    <i class="fas fa-eye"></i>
+                                    <span data-i18n="modul_view_page_sample">Lihat contoh halaman ini</span>
+                                </button>
+                            </div>
+                        </details>
+
+                        <!-- Darurat & Kartu Gambar -->
+                        <details>
+                            <summary class="px-4 py-3.5 hover:bg-rose-50/40 transition">
+                                <span class="px-2.5 py-0.5 rounded-full bg-rose-600 text-white text-[11px] font-bold flex-shrink-0" data-i18n="modul_acc5_badge">Hal. 32–38</span>
+                                <span class="text-sm font-semibold text-primary-950" data-i18n="modul_acc5_title">Nomor Darurat, Lembar Kerja &amp; 12 Kartu Gambar Siap Gunting</span>
+                            </summary>
+                            <div class="px-4 pb-4 pt-2 pl-11 text-sm text-gray-600 space-y-2 border-t border-gray-100">
+                                <p data-i18n="modul_acc5_desc">Panduan segera cari bantuan (IGD/119, SAPA 129, Polisi 110), lembar persetujuan keluarga, kuis Benar-Salah (pre/post), catatan kunjungan, serta 12 kartu gambar aktivitas &amp; perasaan siap fotokopi dan gunting.</p>
+                                <button type="button" data-jump-preview="5" class="text-xs font-semibold text-rose-700 hover:text-rose-900 inline-flex items-center gap-1.5 cursor-pointer">
+                                    <i class="fas fa-scissors"></i>
+                                    <span data-i18n="modul_view_cards_sample">Lihat contoh Kartu Gambar</span>
+                                </button>
+                            </div>
+                        </details>
+                    </div>
+                </div>
+
+                <!-- Panel 2: Intip Halaman (Interactive Page Viewer) -->
+                <div id="panel-halaman" role="tabpanel" aria-labelledby="tab-halaman" hidden="until-found">
+                    <div class="p-5 sm:p-7">
+                        <div class="bg-white rounded-2xl border border-gray-200 p-4 sm:p-6 shadow-xs">
+                            <!-- Active Page Stage -->
+                            <div class="flex flex-col items-center">
+                                <div class="w-full flex items-center justify-between gap-2 mb-3">
+                                    <span id="preview-page-badge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-primary-50 text-primary-800 text-xs font-bold">
+                                        Hal. 1 • Sampul Depan
+                                    </span>
+                                    <div class="flex items-center gap-1.5">
+                                        <button type="button" id="preview-prev-btn" class="w-8 h-8 rounded-full border border-gray-200 hover:border-primary-400 hover:bg-primary-50 text-gray-600 hover:text-primary-800 transition flex items-center justify-center cursor-pointer" aria-label="Halaman sebelumnya">
+                                            <i class="fas fa-chevron-left text-xs"></i>
+                                        </button>
+                                        <span id="preview-counter" class="text-xs font-semibold text-gray-500 px-1.5 tabular-nums">1 / 6</span>
+                                        <button type="button" id="preview-next-btn" class="w-8 h-8 rounded-full border border-gray-200 hover:border-primary-400 hover:bg-primary-50 text-gray-600 hover:text-primary-800 transition flex items-center justify-center cursor-pointer" aria-label="Halaman berikutnya">
+                                            <i class="fas fa-chevron-right text-xs"></i>
+                                        </button>
+                                    </div>
+                                </div>
+
+                                <div class="w-full max-w-[340px] sm:max-w-[380px] bg-gray-100 rounded-xl overflow-hidden border border-gray-200 shadow-md">
+                                    <img id="preview-main-img" src="Modul/previews/modul_cover.webp" loading="lazy" alt="Pratinjau halaman Modul Pendampingan Keluarga" class="w-full h-auto block">
+                                </div>
+
+                                <p id="preview-page-caption" class="text-xs sm:text-sm text-gray-600 text-center mt-3.5 max-w-lg leading-relaxed">
+                                    Sampul buku panduan A5 — Papua Autism Outreach and Inclusion Initiative.
+                                </p>
+                            </div>
+
+                            <!-- Thumbnail Strip -->
+                            <div class="mt-5 pt-4 border-t border-gray-100 grid grid-cols-3 sm:grid-cols-6 gap-2.5" id="preview-thumbs">
+                                <button type="button" class="modul-thumb rounded-lg overflow-hidden border-2 border-gray-200 bg-gray-50 p-1 text-center cursor-pointer" data-preview-idx="0" aria-pressed="true">
+                                    <img src="Modul/previews/modul_cover.webp" loading="lazy" alt="Sampul" class="w-full aspect-[148/210] object-cover rounded">
+                                    <span class="block text-[10px] font-semibold text-gray-700 mt-1 truncate" data-i18n="modul_thumb_0">Sampul</span>
+                                </button>
+                                <button type="button" class="modul-thumb rounded-lg overflow-hidden border-2 border-gray-200 bg-gray-50 p-1 text-center cursor-pointer" data-preview-idx="1" aria-pressed="false">
+                                    <img src="Modul/previews/preview_kunjungan1.webp" loading="lazy" alt="Kunjungan 1" class="w-full aspect-[148/210] object-cover rounded">
+                                    <span class="block text-[10px] font-semibold text-gray-700 mt-1 truncate" data-i18n="modul_thumb_1">Kunjungan 1</span>
+                                </button>
+                                <button type="button" class="modul-thumb rounded-lg overflow-hidden border-2 border-gray-200 bg-gray-50 p-1 text-center cursor-pointer" data-preview-idx="2" aria-pressed="false">
+                                    <img src="Modul/previews/preview_kunjungan2.webp" loading="lazy" alt="Kunjungan 2" class="w-full aspect-[148/210] object-cover rounded">
+                                    <span class="block text-[10px] font-semibold text-gray-700 mt-1 truncate" data-i18n="modul_thumb_2">Kunjungan 2</span>
+                                </button>
+                                <button type="button" class="modul-thumb rounded-lg overflow-hidden border-2 border-gray-200 bg-gray-50 p-1 text-center cursor-pointer" data-preview-idx="3" aria-pressed="false">
+                                    <img src="Modul/previews/preview_kunjungan3.webp" loading="lazy" alt="Kunjungan 3" class="w-full aspect-[148/210] object-cover rounded">
+                                    <span class="block text-[10px] font-semibold text-gray-700 mt-1 truncate" data-i18n="modul_thumb_3">Kunjungan 3</span>
+                                </button>
+                                <button type="button" class="modul-thumb rounded-lg overflow-hidden border-2 border-gray-200 bg-gray-50 p-1 text-center cursor-pointer" data-preview-idx="4" aria-pressed="false">
+                                    <img src="Modul/previews/preview_kunjungan4.webp" loading="lazy" alt="Kunjungan 4" class="w-full aspect-[148/210] object-cover rounded">
+                                    <span class="block text-[10px] font-semibold text-gray-700 mt-1 truncate" data-i18n="modul_thumb_4">Kunjungan 4</span>
+                                </button>
+                                <button type="button" class="modul-thumb rounded-lg overflow-hidden border-2 border-gray-200 bg-gray-50 p-1 text-center cursor-pointer" data-preview-idx="5" aria-pressed="false">
+                                    <img src="Modul/previews/preview_kartu_gambar.webp" loading="lazy" alt="Kartu Gambar" class="w-full aspect-[148/210] object-cover rounded">
+                                    <span class="block text-[10px] font-semibold text-gray-700 mt-1 truncate" data-i18n="modul_thumb_5">Kartu Gambar</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Panel 3: Info & Tim Penyusun -->
+                <div id="panel-info" role="tabpanel" aria-labelledby="tab-info" hidden="until-found">
+                    <div class="p-5 sm:p-7 space-y-5">
+                        <!-- Metadata Grid -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                            <div class="bg-white rounded-2xl border border-gray-200/80 p-4">
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-gray-400 block mb-1" data-i18n="modul_info_prog_lbl">Inisiatif Program</span>
+                                <p class="text-sm font-semibold text-primary-950">Papua Autism Outreach and Inclusion Initiative</p>
+                            </div>
+                            <div class="bg-white rounded-2xl border border-gray-200/80 p-4">
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-gray-400 block mb-1" data-i18n="modul_info_area_lbl">Wilayah Sasaran</span>
+                                <p class="text-sm font-semibold text-primary-950" data-i18n="modul_info_area_val">Kota Sorong &amp; Kabupaten Sorong, Papua Barat Daya</p>
+                            </div>
+                            <div class="bg-white rounded-2xl border border-gray-200/80 p-4">
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-gray-400 block mb-1" data-i18n="modul_info_spec_lbl">Spesifikasi Dokumen</span>
+                                <p class="text-sm font-semibold text-primary-950" data-i18n="modul_info_spec_val">PDF Cetak A5 • 40 Halaman • 21,9 MB • Bahasa Indonesia</p>
+                            </div>
+                            <div class="bg-white rounded-2xl border border-gray-200/80 p-4">
+                                <span class="text-[11px] font-bold uppercase tracking-wider text-gray-400 block mb-1" data-i18n="modul_info_partner_lbl">Didukung Oleh</span>
+                                <div class="flex items-center gap-2.5 mt-0.5">
+                                    <img src="logo_nathansfoundation.png" alt="Nathan's Foundation" class="h-6 w-auto object-contain">
+                                    <span class="text-sm font-semibold text-primary-950">Nathan's Foundation (2026)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Credits Card -->
+                        <div class="bg-white rounded-2xl border border-gray-200/80 p-5">
+                            <h2 class="text-sm font-bold uppercase tracking-wider text-primary-800 mb-3.5" data-i18n="modul_credits_heading">Tim Penyusun &amp; Redaksi</h2>
+                            <dl class="grid grid-cols-1 sm:grid-cols-3 gap-4 text-sm">
+                                <div>
+                                    <dt class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-1" data-i18n="modul_credit_authors">Tim Penyusun</dt>
+                                    <dd class="text-gray-800 font-medium leading-relaxed">Ria Hidayati, S.Psi, M.Ed, Gr<br>Astri Citra Trenasari, S.Kesos</dd>
+                                </div>
+                                <div>
+                                    <dt class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-1" data-i18n="modul_credit_editor">Editor</dt>
+                                    <dd class="text-gray-800 font-medium">Wahdini Husniyah Hajirah, S.P</dd>
+                                </div>
+                                <div>
+                                    <dt class="text-xs font-semibold text-gray-400 uppercase tracking-wider mb-1" data-i18n="modul_credit_layout">Tata Letak</dt>
+                                    <dd class="text-gray-800 font-medium">Ajra Ahdima, S.M</dd>
+                                </div>
+                            </dl>
+                        </div>
+
+                        <!-- Back Cover Quote -->
+                        <blockquote class="rounded-2xl bg-teal-800 text-white p-5 flex items-start gap-3.5 shadow-sm">
+                            <i class="fas fa-quote-left text-teal-300 text-lg mt-0.5 flex-shrink-0"></i>
+                            <p class="font-serif text-base sm:text-lg italic leading-relaxed" data-i18n="modul_quote">
+                                “Setiap anak berhak tumbuh dalam lingkungan yang menerima dan mendukung dirinya.”
+                            </p>
+                        </blockquote>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Modal Sticky Footer -->
+            <div class="px-5 sm:px-7 py-4 border-t border-gray-100 bg-white flex flex-col sm:flex-row items-center justify-between gap-3 flex-shrink-0">
+                <p class="text-xs text-gray-500 text-center sm:text-left" data-i18n="modul_modal_footer_note">
+                    Gratis untuk keluarga, kader, dan pendamping • Format PDF A5 (21,9 MB)
+                </p>
+                <div class="flex items-center gap-2.5 w-full sm:w-auto justify-end">
+                    <form method="dialog">
+                        <button type="submit" class="px-4 py-2.5 rounded-full border border-gray-200 hover:bg-gray-100 text-gray-700 text-xs sm:text-sm font-semibold transition cursor-pointer" data-i18n="modul_btn_close">
+                            Tutup
+                        </button>
+                    </form>
+                    <a href="Modul/BUKU%20PENDAMPINGAN%20KELUARGA%20A5.pdf" download="Modul-Pendampingan-Keluarga-Umma-Muda-Indonesia.pdf" class="bg-gradient-to-r from-primary-600 to-pink-600 hover:from-primary-700 hover:to-pink-700 text-white font-semibold px-5 py-2.5 rounded-full shadow-md hover:shadow-lg transition inline-flex items-center justify-center gap-2 text-xs sm:text-sm">
+                        <i class="fas fa-download"></i>
+                        <span data-i18n="modul_btn_download_full">Unduh PDF Lengkap</span>
+                    </a>
+                </div>
+            </div>
+        </dialog>
+
         <!-- Gallery Section -->
         <section id="galeri" class="scroll-mt-24 py-24 bg-gradient-to-b from-white via-pink-50/20 to-white relative overflow-hidden">
             <!-- Background Decorative Blobs -->
@@ -675,6 +1086,7 @@
                         <li><a href="#beranda" class="text-gray-400 hover:text-accent-400 transition flex items-center gap-2" data-i18n="nav_beranda"><i class="fas fa-chevron-right text-[10px] text-gray-600"></i>Beranda</a></li>
                         <li><a href="#program" class="text-gray-400 hover:text-accent-400 transition flex items-center gap-2" data-i18n="nav_program"><i class="fas fa-chevron-right text-[10px] text-gray-600"></i>Program</a></li>
                         <li><a href="#wilayah" class="text-gray-400 hover:text-accent-400 transition flex items-center gap-2" data-i18n="nav_wilayah"><i class="fas fa-chevron-right text-[10px] text-gray-600"></i>Fokus Wilayah</a></li>
+                        <li><a href="#modul" class="text-gray-400 hover:text-accent-400 transition flex items-center gap-2"><i class="fas fa-chevron-right text-[10px] text-gray-600"></i><span data-i18n="nav_modul">Modul</span></a></li>
                         <li><a href="#galeri" class="text-gray-400 hover:text-accent-400 transition flex items-center gap-2" data-i18n="nav_galeri"><i class="fas fa-chevron-right text-[10px] text-gray-600"></i>Dokumentasi</a></li>
                         <li><a href="#mitra" class="text-gray-400 hover:text-accent-400 transition flex items-center gap-2" data-i18n="nav_mitra"><i class="fas fa-chevron-right text-[10px] text-gray-600"></i>Mitra</a></li>
                     </ul>
