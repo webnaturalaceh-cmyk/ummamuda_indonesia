@@ -139,3 +139,204 @@ body {
     color: #D91B5C;
 }
 
+/* ==========================================
+   Modul Showcase & Interactive Preview Modal
+   ========================================== */
+
+/* 3D Book Cover Mockup */
+.modul-book-wrap {
+    perspective: 1200px;
+}
+
+.modul-book-card {
+    position: relative;
+    border-radius: 0.375rem 1rem 1rem 0.375rem;
+    box-shadow:
+        -6px 10px 24px -6px rgba(75, 1, 56, 0.28),
+        0 20px 38px -12px rgba(75, 1, 56, 0.22),
+        0 0 0 1px rgba(75, 1, 56, 0.08);
+    transform-origin: center left;
+    transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s ease;
+}
+
+.modul-book-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 14px;
+    background: linear-gradient(
+        90deg,
+        rgba(0, 0, 0, 0.22) 0%,
+        rgba(255, 255, 255, 0.28) 38%,
+        rgba(0, 0, 0, 0.08) 65%,
+        transparent 100%
+    );
+    border-radius: 0.375rem 0 0 0.375rem;
+    pointer-events: none;
+    z-index: 2;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .modul-book-card:hover {
+        transform: translateY(-6px) rotateY(-4deg);
+        box-shadow:
+            -10px 18px 32px -6px rgba(75, 1, 56, 0.32),
+            0 28px 46px -14px rgba(75, 1, 56, 0.24),
+            0 0 0 1px rgba(204, 0, 150, 0.22);
+    }
+}
+
+/* Native <dialog> Modal (scoped to [open] so closed state stays hidden) */
+dialog.modul-dialog {
+    padding: 0;
+    border: 1px solid #f3e8f0;
+    border-radius: 1.5rem;
+    width: min(56rem, calc(100vw - 1.5rem));
+    max-width: 100%;
+    max-height: min(90dvh, 840px);
+    margin: auto;
+    background: #ffffff;
+    box-shadow: 0 25px 60px -12px rgba(45, 0, 35, 0.45);
+    overflow: hidden;
+}
+
+dialog.modul-dialog[open] {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Mandatory scroll containment on modal and backdrop */
+dialog.modul-dialog:modal {
+    overscroll-behavior: contain;
+}
+
+dialog.modul-dialog::backdrop {
+    overflow: hidden;
+    overscroll-behavior: contain;
+    background: rgba(26, 2, 20, 0.72);
+    backdrop-filter: blur(5px);
+    -webkit-backdrop-filter: blur(5px);
+}
+
+.modul-dialog-body {
+    overscroll-behavior: contain;
+}
+
+/* Accessible Single-Row Tabs */
+.modul-tablist {
+    display: flex;
+    overflow-x: auto;
+    scrollbar-width: none;
+    scroll-snap-type: inline proximity;
+    gap: 0.25rem;
+}
+
+.modul-tablist::-webkit-scrollbar {
+    display: none;
+}
+
+.modul-tab {
+    flex: none;
+    position: relative;
+    scroll-snap-align: start;
+    color: #4b5563;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+.modul-tab:hover {
+    color: #4b0138;
+}
+
+.modul-tab[aria-selected="true"] {
+    color: #4b0138;
+}
+
+.modul-tab[aria-selected="true"]::after {
+    content: "";
+    position: absolute;
+    inset: auto 0 0 0;
+    border-block-end: 3px solid #cc0096;
+    border-radius: 3px 3px 0 0;
+}
+
+.modul-tab:focus-visible {
+    outline: 2px solid #cc0096;
+    outline-offset: -2px;
+    border-radius: 0.5rem;
+}
+
+/* Native <details> Accordion inside Modal */
+.modul-accordion details {
+    border: 1px solid #e5e7eb;
+    border-radius: 1rem;
+    background: #ffffff;
+    overflow: hidden;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.modul-accordion details[open] {
+    border-color: #f4b8e2;
+    box-shadow: 0 6px 20px -8px rgba(75, 1, 56, 0.12);
+}
+
+.modul-accordion summary {
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    cursor: pointer;
+    user-select: none;
+}
+
+.modul-accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+.modul-accordion summary::before {
+    content: "";
+    inline-size: 1rem;
+    block-size: 1rem;
+    flex-shrink: 0;
+    background-color: #9ca3af;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath fill-rule='evenodd' d='M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z' clip-rule='evenodd'/%3E%3C/svg%3E") no-repeat center / contain;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='currentColor'%3E%3Cpath fill-rule='evenodd' d='M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z' clip-rule='evenodd'/%3E%3C/svg%3E") no-repeat center / contain;
+    rotate: -90deg;
+}
+
+.modul-accordion details[open] > summary::before {
+    background-color: #cc0096;
+    rotate: 0deg;
+}
+
+.modul-accordion details::details-content {
+    interpolate-size: allow-keywords;
+    overflow: clip;
+    contain: layout;
+}
+
+.modul-accordion details:not([open])::details-content {
+    block-size: 0;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .modul-accordion summary::before {
+        transition: rotate 0.2s ease, background-color 0.2s ease;
+    }
+
+    .modul-accordion details::details-content {
+        transition: block-size 0.28s ease-in-out, content-visibility 0.28s allow-discrete, display 0.28s allow-discrete;
+    }
+}
+
+/* Page Preview Thumbnail Active State */
+.modul-thumb {
+    transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.modul-thumb[aria-pressed="true"] {
+    border-color: #cc0096;
+    box-shadow: 0 0 0 2px rgba(204, 0, 150, 0.25);
+    transform: translateY(-2px);
+}
+
+
