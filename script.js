@@ -4,6 +4,7 @@ const translations = {
     "nav_beranda": { id: "Beranda", en: "Home" },
     "nav_program": { id: "Program", en: "Programs" },
     "nav_wilayah": { id: "Fokus Wilayah", en: "Focus Areas" },
+    "nav_modul": { id: "Modul", en: "Module" },
     "nav_galeri": { id: "Galeri", en: "Gallery" },
     "nav_mitra": { id: "Mitra", en: "Partners" },
     "nav_kontak": { id: "Kontak", en: "Contact" },
@@ -52,6 +53,78 @@ const translations = {
     "focus6_title": { id: "Maluku", en: "Maluku" },
     "focus6_desc": { id: "Menjangkau pulau-pulau terpencil dengan penyediaan sistem filtrasi air bersih, penanganan stunting kepulauan, dan aksesibilitas dasar.", en: "Reaching remote outer islands with clean water filtration systems, island stunting interventions, and basic accessibility." },
     "modal_map_title": { id: "Peta Lokasi Intervensi", en: "Intervention Location Map" },
+    "modul_badge": { id: "Publikasi &amp; Modul Gratis", en: "Free Publication &amp; Module" },
+    "modul_section_title": { id: "Modul Pendampingan Keluarga", en: "Family Mentoring Module" },
+    "modul_section_desc": { id: "Panduan praktis berbasis kunjungan rumah untuk mendampingi keluarga dengan anak autisme atau indikasi autisme secara hangat, inklusif, dan mudah dipraktikkan.", en: "A practical home-visit guide for supporting families of children with autism or autism indicators in a warm, inclusive, and actionable way." },
+    "modul_cover_hint": { id: "Klik untuk Intip Isi", en: "Click to Preview" },
+    "modul_meta_free": { id: "Gratis", en: "Free" },
+    "modul_meta_pages": { id: "40 Halaman • A5", en: "40 Pages • A5" },
+    "modul_meta_year": { id: "Edisi 2026", en: "2026 Edition" },
+    "modul_book_title": { id: "Modul Pendampingan Keluarga", en: "Family Mentoring Module" },
+    "modul_book_subtitle": { id: "Buku panduan 4 kunjungan rumah untuk keluarga dengan anak autisme atau indikasi autisme", en: "4-home-visit handbook for families of children with autism or signs of autism" },
+    "modul_book_desc": { id: "Disusun oleh Umma Muda Indonesia untuk keluarga Orang Asli Papua di Kota &amp; Kabupaten Sorong. Membantu pendamping dan orang tua menjalankan 4 sesi terarah (60 menit/kunjungan) tanpa menghakimi, lengkap dengan latihan rumah yang praktis.", en: "Developed by Umma Muda Indonesia for Indigenous Papuan families in Sorong City &amp; Sorong Regency. Guides mentors and parents through 4 structured, non-judgmental home visits (60 minutes each) with practical home exercises." },
+    "modul_visits_heading": { id: "Isi Utama  4 Kunjungan Terarah", en: "Core Content  4 Structured Home Visits" },
+    "modul_v1_title": { id: "Mengenal anak saya", en: "Getting to know my child" },
+    "modul_v1_short": { id: "Meluruskan mitos, tanda awal &amp; profil anak", en: "Dispelling myths, early signs &amp; child profile" },
+    "modul_v2_title": { id: "Bicara &amp; bermain bersama", en: "Talking &amp; playing together" },
+    "modul_v2_short": { id: "5 cara komunikasi &amp; panduan bermain 5 menit", en: "5 communication ways &amp; 5-minute play guide" },
+    "modul_v3_title": { id: "Kegiatan harian &amp; saat kewalahan", en: "Daily routines &amp; overwhelm moments" },
+    "modul_v3_short": { id: "Jadwal visual, langkah aman &amp; Rencana tenang", en: "Visual schedules, safe steps &amp; Calm plan" },
+    "modul_v4_title": { id: "Keluarga tidak sendiri", en: "Families are not alone" },
+    "modul_v4_short": { id: "Kesehatan pengasuh, Lingkaran bantuan &amp; Rencana 3 bulan", en: "Caregiver wellbeing, Support circle &amp; 3-month plan" },
+    "modul_bonus_text": { id: "<strong>Termasuk Bonus Siap Cetak:</strong> Lembar kerja pendamping, panduan nomor darurat (119 / SAPA 129), serta <strong>12 kartu gambar komunikasi</strong> siap fotokopi &amp; gunting.", en: "<strong>Includes Printable Extras:</strong> Mentor worksheets, emergency contacts guide (119 / SAPA 129), and <strong>12 visual communication flashcards</strong> ready to photocopy &amp; cut." },
+    "modul_btn_download": { id: "Unduh Modul PDF", en: "Download PDF Module" },
+    "modul_file_size": { id: "21,9 MB • ID", en: "21.9 MB • ID" },
+    "modul_btn_preview": { id: "Intip Isi Modul", en: "Preview Module" },
+    "modul_supported_by": { id: "Didukung oleh <strong class=\"text-gray-700\">Nathan's Foundation</strong>", en: "Supported by <strong class=\"text-gray-700\">Nathan's Foundation</strong>" },
+    "modul_lang_note": { id: "Dokumen PDF berbahasa Indonesia", en: "PDF document is in Indonesian" },
+    "modul_modal_kicker": { id: "Pratinjau Modul", en: "Module Preview" },
+    "modul_modal_title": { id: "Modul Pendampingan Keluarga", en: "Family Mentoring Module" },
+    "modul_modal_meta": { id: "40 Halaman • Format A5 • Papua Autism Outreach (2026)", en: "40 Pages • A5 Format • Papua Autism Outreach (2026)" },
+    "modul_tab_summary": { id: "Ringkasan 4 Kunjungan", en: "4-Visit Summary" },
+    "modul_tab_pages": { id: "Intip Halaman (6)", en: "Page Previews (6)" },
+    "modul_tab_info": { id: "Info &amp; Tim Penyusun", en: "Info &amp; Authors" },
+    "modul_acc_intro": { id: "Modul dirancang untuk 4 kali kunjungan rumah berdurasi <strong>60 menit</strong> per kunjungan (Menyapa 10 mnt • Belajar 15 mnt • Mencoba bersama 20 mnt • Latihan rumah 10 mnt • Penutup 5 mnt).", en: "Designed for 4 home visits lasting <strong>60 minutes</strong> each (Greeting 10 min • Learning 15 min • Practicing together 20 min • Home exercise 10 min • Closing 5 min)." },
+    "modul_acc0_badge": { id: "Hal. 2–6", en: "Pages 2–6" },
+    "modul_acc0_title": { id: "Pembuka, Tujuan &amp; Pegangan Pendamping", en: "Introduction, Goals &amp; Mentor Guide" },
+    "modul_acc0_desc": { id: "Memuat panduan penggunaan buku untuk keluarga dan kader, alur kunjungan 60 menit, serta etika pendampingan (datang sebagai teman belajar, menjaga kerahasiaan, tanpa menyalahkan orang tua).", en: "Covers how families and community mentors use the handbook, the 60-minute session flow, and mentoring ethics (visiting as a learning partner, confidentiality, and zero parent blame)." },
+    "modul_acc1_badge": { id: "Kunjungan 1 • Hal. 7–14", en: "Visit 1 • Pages 7–14" },
+    "modul_acc1_title": { id: "Mengenal anak saya", en: "Getting to know my child" },
+    "modul_acc1_desc": { id: "Membantu keluarga memahami autisme secara hangat: meluruskan stigma &amp; mitos (\"Kata orang, dan yang benar\"), mengenali tanda yang perlu diperiksa (acuan CDC), menyusun profil kekuatan anak, dan latihan rumah 1.", en: "Helps families understand autism warmly: addressing stigma and myths, recognizing developmental signs (CDC reference), mapping the child's strengths, and Home Exercise 1." },
+    "modul_acc2_badge": { id: "Kunjungan 2 • Hal. 15–20", en: "Visit 2 • Pages 15–20" },
+    "modul_acc2_title": { id: "Bicara dan bermain bersama", en: "Talking and playing together" },
+    "modul_acc2_desc": { id: "Memahami bahwa anak yang belum bicara tetap berkomunikasi. Berisi 5 cara komunikasi efektif di rumah, panduan bermain bersama 5 menit setiap hari, memberi dua pilihan, serta ceklis latihan rumah 2.", en: "Highlights that non-speaking children still communicate. Features 5 everyday communication methods, a 5-minute daily play guide, offering two choices, and Home Exercise 2 checklist." },
+    "modul_acc3_badge": { id: "Kunjungan 3 • Hal. 21–26", en: "Visit 3 • Pages 21–26" },
+    "modul_acc3_title": { id: "Kegiatan harian dan saat anak kewalahan", en: "Daily routines and overwhelm moments" },
+    "modul_acc3_desc": { id: "Membangun rutinitas visual sederhana (mis. urutan mandi), mengenali pemicu anak kewalahan, langkah aman menenangkan anak (termasuk pesan tegas anti-pasung/ikat), dan lembar \"Rencana tenang\".", en: "Builds simple visual routines, identifies sensory/emotional triggers, outlines safe calming steps (including a firm anti-restraint/pasung message), and provides a \"Calm Plan\" sheet." },
+    "modul_acc4_badge": { id: "Kunjungan 4 • Hal. 27–31", en: "Visit 4 • Pages 27–31" },
+    "modul_acc4_title": { id: "Keluarga tidak sendiri", en: "Families are not alone" },
+    "modul_acc4_desc": { id: "Menjaga kesehatan fisik dan mental pengasuh, latihan menjawab komentar lingkungan dengan tenang, memetakan \"Lingkaran bantuan\", dan menyusun \"Rencana 3 bulan\" bersama keluarga.", en: "Supports caregiver wellbeing, practices calm responses to community stigma, maps a family \"Circle of Support\", and creates an actionable \"3-Month Plan\"." },
+    "modul_acc5_badge": { id: "Hal. 32–38", en: "Pages 32–38" },
+    "modul_acc5_title": { id: "Nomor Darurat, Lembar Kerja &amp; 12 Kartu Gambar Siap Gunting", en: "Emergency Numbers, Worksheets &amp; 12 Printable Flashcards" },
+    "modul_acc5_desc": { id: "Panduan segera cari bantuan (IGD/119, SAPA 129, Polisi 110), lembar persetujuan keluarga, kuis Benar-Salah (pre/post), catatan kunjungan, serta 12 kartu gambar aktivitas &amp; perasaan siap fotokopi dan gunting.", en: "Emergency medical &amp; child-protection contacts (ER/119, SAPA 129, Police 110), family consent form, pre/post True-False quiz, visit notes, and 12 photocopy-and-cut activity &amp; feeling cards." },
+    "modul_view_page_sample": { id: "Lihat contoh halaman ini", en: "View sample page" },
+    "modul_view_cards_sample": { id: "Lihat contoh Kartu Gambar", en: "View sample Flashcards" },
+    "modul_thumb_0": { id: "Sampul", en: "Cover" },
+    "modul_thumb_1": { id: "Kunjungan 1", en: "Visit 1" },
+    "modul_thumb_2": { id: "Kunjungan 2", en: "Visit 2" },
+    "modul_thumb_3": { id: "Kunjungan 3", en: "Visit 3" },
+    "modul_thumb_4": { id: "Kunjungan 4", en: "Visit 4" },
+    "modul_thumb_5": { id: "Kartu Gambar", en: "Flashcards" },
+    "modul_info_prog_lbl": { id: "Inisiatif Program", en: "Program Initiative" },
+    "modul_info_area_lbl": { id: "Wilayah Sasaran", en: "Target Area" },
+    "modul_info_area_val": { id: "Kota Sorong &amp; Kabupaten Sorong, Papua Barat Daya", en: "Sorong City &amp; Sorong Regency, Southwest Papua" },
+    "modul_info_spec_lbl": { id: "Spesifikasi Dokumen", en: "Document Specs" },
+    "modul_info_spec_val": { id: "PDF Cetak A5 • 40 Halaman • 21,9 MB • Bahasa Indonesia", en: "Print-ready A5 PDF • 40 Pages • 21.9 MB • Indonesian" },
+    "modul_info_partner_lbl": { id: "Didukung Oleh", en: "Supported By" },
+    "modul_credits_heading": { id: "Tim Penyusun &amp; Redaksi", en: "Authors &amp; Editorial Team" },
+    "modul_credit_authors": { id: "Tim Penyusun", en: "Authors" },
+    "modul_credit_editor": { id: "Editor", en: "Editor" },
+    "modul_credit_layout": { id: "Tata Letak", en: "Layout &amp; Design" },
+    "modul_quote": { id: "“Setiap anak berhak tumbuh dalam lingkungan yang menerima dan mendukung dirinya.”", en: "“Every child deserves to grow up in an environment that accepts and supports them.”" },
+    "modul_modal_footer_note": { id: "Gratis untuk keluarga, kader, dan pendamping • Format PDF A5 (21,9 MB)", en: "Free for families, community health workers &amp; mentors • A5 PDF (21.9 MB)" },
+    "modul_btn_close": { id: "Tutup", en: "Close" },
+    "modul_btn_download_full": { id: "Unduh PDF Lengkap", en: "Download Full PDF" },
     "mitra_badge": { id: "Dukungan Lintas Sektor", en: "Cross-Sector Support" },
     "mitra_title": { id: "Mitra & Pendukung", en: "Partners & Supporters" },
     "mitra_desc": { id: "Kolaborasi strategis demi mewujudkan pembangunan inklusif dan berkelanjutan di Indonesia.", en: "Strategic collaboration to realize inclusive and sustainable development in Indonesia." },
@@ -151,6 +224,11 @@ function applyLanguage(lang) {
     // 4. Update map popup language if Leaflet map is initialized
     if (typeof window.updateMapLanguage === 'function') {
         window.updateMapLanguage(lang);
+    }
+
+    // 5. Update module preview viewer language if initialized
+    if (typeof window.updateModulLanguage === 'function') {
+        window.updateModulLanguage(lang);
     }
 }
 
@@ -507,6 +585,218 @@ document.addEventListener('DOMContentLoaded', () => {
                 currentMarker.setPopupContent(lang === 'id' ? loc.infoId : loc.infoEn);
                 currentMarker.openPopup();
             }
+        };
+    }
+
+    // ==========================================
+    // Modul Pendampingan Keluarga Preview Modal
+    // ==========================================
+    const modulModal = document.getElementById('modul-preview-modal');
+    if (modulModal) {
+        const openModulBtn = document.getElementById('open-modul-modal');
+        const coverModulTrigger = document.getElementById('cover-modul-trigger');
+        const tablist = modulModal.querySelector('[role="tablist"]');
+        const tabs = Array.from(modulModal.querySelectorAll('[role="tab"]'));
+        const panels = Array.from(modulModal.querySelectorAll('[role="tabpanel"]'));
+
+        const previewSlides = [
+            {
+                src: 'Modul/previews/modul_cover.webp',
+                badgeId: 'Hal. 1 • Sampul Depan',
+                badgeEn: 'Page 1 • Front Cover',
+                captionId: 'Sampul buku panduan A5 — Papua Autism Outreach and Inclusion Initiative.',
+                captionEn: 'A5 handbook cover — Papua Autism Outreach and Inclusion Initiative.'
+            },
+            {
+                src: 'Modul/previews/preview_kunjungan1.webp',
+                badgeId: 'Hal. 7 • Kunjungan 1',
+                badgeEn: 'Page 7 • Visit 1',
+                captionId: 'Kunjungan 1: Mengenal anak saya — meluruskan stigma, memahami autisme secara hangat, dan mengenali kekuatan anak.',
+                captionEn: 'Visit 1: Getting to know my child — dispelling stigma, understanding autism warmly, and recognizing strengths.'
+            },
+            {
+                src: 'Modul/previews/preview_kunjungan2.webp',
+                badgeId: 'Hal. 15 • Kunjungan 2',
+                badgeEn: 'Page 15 • Visit 2',
+                captionId: 'Kunjungan 2: Bicara dan bermain bersama — 5 cara komunikasi praktis dan panduan bermain 5 menit setiap hari.',
+                captionEn: 'Visit 2: Talking and playing together — 5 practical communication methods and a daily 5-minute play guide.'
+            },
+            {
+                src: 'Modul/previews/preview_kunjungan3.webp',
+                badgeId: 'Hal. 21 • Kunjungan 3',
+                badgeEn: 'Page 21 • Visit 3',
+                captionId: 'Kunjungan 3: Kegiatan harian dan saat anak kewalahan — rutinitas visual dan langkah aman menenangkan anak.',
+                captionEn: 'Visit 3: Daily routines and overwhelm moments — visual routines and safe calming steps.'
+            },
+            {
+                src: 'Modul/previews/preview_kunjungan4.webp',
+                badgeId: 'Hal. 27 • Kunjungan 4',
+                badgeEn: 'Page 27 • Visit 4',
+                captionId: 'Kunjungan 4: Keluarga tidak sendiri — menjaga kesehatan pengasuh, Lingkaran bantuan, dan Rencana 3 bulan.',
+                captionEn: 'Visit 4: Families are not alone — caregiver wellbeing, Circle of Support, and 3-Month Plan.'
+            },
+            {
+                src: 'Modul/previews/preview_kartu_gambar.webp',
+                badgeId: 'Hal. 37 • Kartu Gambar Siap Gunting',
+                badgeEn: 'Page 37 • Printable Flashcards',
+                captionId: 'Bonus siap fotokopi & gunting: 12 kartu gambar aktivitas dan perasaan untuk membantu komunikasi harian anak.',
+                captionEn: 'Ready to photocopy & cut: 12 activity and feeling flashcards to support daily child communication.'
+            }
+        ];
+
+        let activeSlideIdx = 0;
+        const mainImg = document.getElementById('preview-main-img');
+        const pageBadge = document.getElementById('preview-page-badge');
+        const pageCaption = document.getElementById('preview-page-caption');
+        const pageCounter = document.getElementById('preview-counter');
+        const prevBtn = document.getElementById('preview-prev-btn');
+        const nextBtn = document.getElementById('preview-next-btn');
+        const thumbBtns = Array.from(modulModal.querySelectorAll('.modul-thumb'));
+
+        function renderPreviewSlide(index) {
+            activeSlideIdx = (index + previewSlides.length) % previewSlides.length;
+            const slide = previewSlides[activeSlideIdx];
+            if (mainImg) {
+                mainImg.src = slide.src;
+                mainImg.alt = currentLang === 'id' ? slide.badgeId : slide.badgeEn;
+            }
+            if (pageBadge) {
+                pageBadge.textContent = currentLang === 'id' ? slide.badgeId : slide.badgeEn;
+            }
+            if (pageCaption) {
+                pageCaption.textContent = currentLang === 'id' ? slide.captionId : slide.captionEn;
+            }
+            if (pageCounter) {
+                pageCounter.textContent = `${activeSlideIdx + 1} / ${previewSlides.length}`;
+            }
+            thumbBtns.forEach((btn, idx) => {
+                btn.setAttribute('aria-pressed', idx === activeSlideIdx ? 'true' : 'false');
+            });
+        }
+
+        function selectTab(selectedTab, shouldFocus = false) {
+            const targetId = selectedTab.getAttribute('data-tab-target');
+            tabs.forEach(tab => {
+                const isSelected = tab === selectedTab;
+                tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+                tab.toggleAttribute('focusgroupstart', isSelected);
+                tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+            });
+            panels.forEach(panel => {
+                const isMatch = panel.id === targetId;
+                if (isMatch) {
+                    panel.hidden = false;
+                    panel.setAttribute('tabindex', '0');
+                } else {
+                    panel.hidden = 'until-found';
+                    panel.removeAttribute('tabindex');
+                }
+            });
+            selectedTab.scrollIntoView({ block: 'nearest', inline: 'nearest' });
+            if (shouldFocus) {
+                selectedTab.focus();
+            }
+        }
+
+        function openModulModal(tabId = 'tab-ringkasan', slideIdx = null) {
+            const tab = document.getElementById(tabId) || tabs[0];
+            if (tab) selectTab(tab, false);
+            if (slideIdx !== null) renderPreviewSlide(slideIdx);
+            if (!modulModal.open) {
+                modulModal.showModal();
+            }
+        }
+
+        // Open triggers
+        if (openModulBtn) {
+            openModulBtn.addEventListener('click', () => openModulModal('tab-ringkasan'));
+        }
+        if (coverModulTrigger) {
+            coverModulTrigger.addEventListener('click', () => openModulModal('tab-halaman', 0));
+        }
+
+        // 4 Visit mini-cards on showcase open directly to that chapter preview
+        document.querySelectorAll('[data-open-modul-tab]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const tabName = btn.getAttribute('data-open-modul-tab');
+                const idx = parseInt(btn.getAttribute('data-preview-index'), 10);
+                openModulModal(tabName === 'halaman' ? 'tab-halaman' : 'tab-ringkasan', Number.isNaN(idx) ? 0 : idx);
+            });
+        });
+
+        // Accordion "View sample page" buttons jump straight to Page Previews tab
+        modulModal.querySelectorAll('[data-jump-preview]').forEach(btn => {
+            btn.addEventListener('click', () => {
+                const idx = parseInt(btn.getAttribute('data-jump-preview'), 10);
+                renderPreviewSlide(Number.isNaN(idx) ? 0 : idx);
+                const pageTab = document.getElementById('tab-halaman');
+                if (pageTab) selectTab(pageTab, true);
+            });
+        });
+
+        // Tab click & keyboard arrow navigation (selection follows focus)
+        tabs.forEach((tab, idx) => {
+            tab.setAttribute('tabindex', tab.getAttribute('aria-selected') === 'true' ? '0' : '-1');
+            tab.addEventListener('click', () => selectTab(tab, false));
+            tab.addEventListener('keydown', (e) => {
+                let nextIdx = null;
+                if (e.key === 'ArrowRight') nextIdx = (idx + 1) % tabs.length;
+                else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + tabs.length) % tabs.length;
+                else if (e.key === 'Home') nextIdx = 0;
+                else if (e.key === 'End') nextIdx = tabs.length - 1;
+
+                if (nextIdx !== null) {
+                    e.preventDefault();
+                    selectTab(tabs[nextIdx], true);
+                }
+            });
+        });
+
+        // Sync tab state if browser find-in-page reveals a hidden="until-found" panel
+        panels.forEach(panel => {
+            panel.addEventListener('beforematch', () => {
+                const owningTab = tabs.find(t => t.getAttribute('data-tab-target') === panel.id);
+                if (owningTab) selectTab(owningTab, false);
+            });
+        });
+
+        // Preview viewer navigation
+        if (prevBtn) prevBtn.addEventListener('click', () => renderPreviewSlide(activeSlideIdx - 1));
+        if (nextBtn) nextBtn.addEventListener('click', () => renderPreviewSlide(activeSlideIdx + 1));
+        thumbBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const idx = parseInt(btn.getAttribute('data-preview-idx'), 10);
+                if (!Number.isNaN(idx)) renderPreviewSlide(idx);
+            });
+        });
+
+        // Reset dialog returnValue on close (per modern <dialog> guidance)
+        modulModal.addEventListener('close', () => {
+            modulModal.returnValue = '';
+        });
+
+        // Mandatory light-dismiss fallback for browsers without native closedby="any" (e.g. Safari)
+        if (!('closedBy' in HTMLDialogElement.prototype)) {
+            const isOutsideDialog = (e) => {
+                const rect = modulModal.getBoundingClientRect();
+                return e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom;
+            };
+            let pressedOutside = false;
+            modulModal.addEventListener('pointerdown', (e) => {
+                pressedOutside = isOutsideDialog(e);
+            });
+            modulModal.addEventListener('pointerup', (e) => {
+                if (pressedOutside && isOutsideDialog(e)) {
+                    modulModal.close();
+                }
+                pressedOutside = false;
+            });
+        }
+
+        // Initial slide render & language hook
+        renderPreviewSlide(0);
+        window.updateModulLanguage = function () {
+            renderPreviewSlide(activeSlideIdx);
         };
     }
 
